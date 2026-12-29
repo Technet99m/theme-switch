@@ -43,7 +43,7 @@ theme-switch/
     ├── glass-purple.sh
     ├── glass-green.sh
     ├── glass-red.sh
-    └── glass-yellow.sh
+    └── glass-field.sh
 ```
 
 ## Adding a theme
