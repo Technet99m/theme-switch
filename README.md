@@ -1,5 +1,7 @@
 # theme-switch
 
+> **This repository has moved.** theme-switch now lives in [Technet99m/rice](https://github.com/Technet99m/rice/tree/main/theme-switch), together with the rest of the desktop. This one is archived and gets no updates.
+
 A QuickShell-based theme picker for Hyprland rices. Displays a fullscreen overlay with animated wallpaper circles — click or use arrow keys to switch themes instantly.
 
 ![Theme picker showing circular wallpaper previews with colored rings]
